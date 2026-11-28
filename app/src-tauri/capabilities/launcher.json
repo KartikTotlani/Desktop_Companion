@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "launcher",
+  "description": "NOVA launcher: Rust validates and confirms all app operations",
+  "windows": ["launcher"],
+  "permissions": []
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "visual-mask",
+  "description": "NOVA selectable, temporary desktop visual masking controls",
+  "windows": ["visual-mask"],
+  "permissions": []
+}

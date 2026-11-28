@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "window-mask",
+  "description": "NOVA explicit window listing and reversible visibility controls",
+  "windows": ["window-mask"],
+  "permissions": []
+}

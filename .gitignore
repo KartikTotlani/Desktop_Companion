@@ -1,0 +1,19 @@
+# Local tooling and temporary files
+work/
+release/
+reference/
+
+# Dependencies
+node_modules/
+target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local OS files
+.DS_Store
+Thumbs.db
+# Superseded website draft
+site/

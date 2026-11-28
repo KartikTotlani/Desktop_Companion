@@ -12,6 +12,7 @@ body,
 }
 
 .stage {
+  position: relative;
   width: 100%;
   height: 100%;
   box-sizing: border-box;
@@ -20,3 +21,84 @@ body,
   justify-content: center;
   background: transparent;
 }
+
+body:has(.launcher), body:has(.launcher) #root { background:#080d1c; color:#f2f6ff; overflow:auto; user-select:text; }
+.launcher { min-height:100vh; box-sizing:border-box; padding:22px 24px; font:14px/1.45 "Segoe UI",system-ui,sans-serif; background:radial-gradient(ellipse at 95% 0,#19386c 0,transparent 55%),#080d1c; }
+.launcher-kicker { margin:0 0 5px; color:#7ce8f6; font-size:10px; font-weight:800; letter-spacing:.14em; }
+.launcher h1 { margin:0; font-size:23px; }
+.launcher-description { margin:8px 0 13px; color:#b1bfd9; font-size:12px; }
+.launcher-target { overflow:hidden; padding:9px 11px; border:1px solid #253658; border-radius:9px; background:#101a30; color:#dce6fb; text-overflow:ellipsis; white-space:nowrap; font-size:12px; }
+.launcher-power-choice { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:10px; color:#b1bfd9; font-size:12px; }
+.launcher-power-choice select { min-width:150px; padding:7px 9px; border:1px solid #33476d; border-radius:8px; background:#101a30; color:#f2f6ff; font:12px "Segoe UI",system-ui,sans-serif; }
+.launcher-actions { display:flex; gap:8px; margin-top:12px; }
+.launcher-actions button { border:1px solid #89b1ff65; border-radius:8px; padding:8px 12px; background:#3875e8; color:white; font:600 12px "Segoe UI",system-ui,sans-serif; cursor:pointer; }
+.launcher-actions button:disabled { opacity:.5; cursor:default; }
+.launcher-actions .launcher-clear { margin-left:auto; background:transparent; color:#b1bfd9; }
+.launcher-status { min-height:18px; margin:10px 0 4px; color:#9eabc3; font-size:11px; }
+.launcher-note { margin:0; color:#7788a7; font-size:10px; }
+.power-canvas { position:fixed; inset:0; width:100vw; height:100vh; display:block; pointer-events:none; }
+body:has(.window-mask-panel), body:has(.window-mask-panel) #root { background:#080d1c; color:#f2f6ff; overflow:auto; user-select:text; }
+.window-mask-panel { min-height:100vh; box-sizing:border-box; padding:24px; font:14px/1.45 "Segoe UI",system-ui,sans-serif; background:radial-gradient(ellipse at 95% 0,#19386c 0,transparent 55%),#080d1c; }
+.window-mask-panel h1 { margin:0; font-size:23px; }
+.window-mask-actions { display:flex; gap:8px; margin-top:12px; }
+.window-mask-actions button,.window-mask-list button { border:1px solid #89b1ff65; border-radius:8px; padding:8px 12px; background:#3875e8; color:white; font:600 12px "Segoe UI",system-ui,sans-serif; cursor:pointer; }
+.window-mask-actions .launcher-clear { margin-left:auto; background:transparent; color:#b1bfd9; }
+.window-mask-actions button:disabled,.window-mask-list button:disabled { opacity:.5; cursor:default; }
+.window-mask-list { display:grid; gap:8px; padding:0; list-style:none; }
+.window-mask-list li { display:flex; align-items:center; gap:12px; padding:10px 12px; border:1px solid #253658; border-radius:9px; background:#101a30; }
+.window-mask-list li span { flex:1; overflow:hidden; color:#dce6fb; text-overflow:ellipsis; white-space:nowrap; }
+.window-mask-list button { padding:6px 10px; background:#354966; }
+body:has(.screensaver), body:has(.screensaver) #root { background:#050817; overflow:hidden; user-select:none; }
+.screensaver { position:fixed; inset:0; display:grid; place-items:center; background:#050817; color:#eaf7ff; font:14px "Segoe UI",system-ui,sans-serif; cursor:pointer; }
+.screensaver canvas { position:absolute; inset:0; width:100%; height:100%; }
+.screensaver button { position:absolute; bottom:28px; padding:9px 14px; border:1px solid #85ddff55; border-radius:999px; background:#071a35aa; color:#d5edff; font:12px "Segoe UI",system-ui,sans-serif; cursor:pointer; opacity:.72; }
+body:has(.settings-panel), body:has(.settings-panel) #root { background:#080d1c; color:#f2f6ff; overflow:auto; user-select:text; }
+.settings-panel { min-height:100vh; box-sizing:border-box; padding:24px; font:14px/1.45 "Segoe UI",system-ui,sans-serif; background:radial-gradient(ellipse at 95% 0,#19386c 0,transparent 55%),#080d1c; }
+.settings-panel h1 { margin:0 0 16px; font-size:23px; }
+.setting-row { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:14px 12px; margin-top:9px; border:1px solid #253658; border-radius:10px; background:#101a30; }
+.setting-row span:first-child { display:grid; gap:4px; }
+.setting-row strong { color:#e4edff; font-size:13px; }
+.setting-row small { color:#98a9c6; font-size:11px; }
+.setting-row input { width:19px; height:19px; accent-color:#58d7ed; }
+.setting-on { color:#72e7c0; font-size:12px; font-weight:700; }
+body:has(.worlds-panel), body:has(.worlds-panel) #root { background:#080d1c; color:#f2f6ff; overflow:auto; user-select:text; }
+.worlds-panel { min-height:100vh; box-sizing:border-box; padding:22px 24px; font:14px/1.45 "Segoe UI",system-ui,sans-serif; background:radial-gradient(ellipse at 95% 0,#19386c 0,transparent 55%),#080d1c; }
+.worlds-panel h1 { margin:0; font-size:23px; }
+.worlds-panel h2 { margin:17px 0 8px; color:#dbe8ff; font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+.world-scene-grid,.world-layer-grid { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+.world-scene-grid button,.world-layer-grid button,.world-actions button { min-height:35px; border:1px solid #ffffff20; border-radius:8px; padding:7px 9px; background:#ffffff08; color:#dce6fb; font:600 11px "Segoe UI",system-ui,sans-serif; text-align:left; cursor:pointer; }
+.world-scene-grid button[aria-pressed="true"],.world-layer-grid button[aria-pressed="true"] { border-color:#7ce8f6; background:#27517a70; color:#f2fbff; }
+.world-setting-row { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:12px; margin-top:12px; border:1px solid #253658; border-radius:10px; background:#101a30; }
+.world-setting-row span { display:grid; gap:4px; }
+.world-setting-row strong { color:#e4edff; font-size:13px; }
+.world-setting-row small { color:#98a9c6; font-size:11px; }
+.world-setting-row input { width:19px; height:19px; accent-color:#58d7ed; }
+.world-actions { display:flex; gap:8px; margin-top:14px; }
+.world-actions button { padding-inline:12px; text-align:center; }
+.world-actions .world-start { border-color:#89b1ff65; background:#3875e8; color:white; }
+.world-actions button:disabled { opacity:.5; cursor:default; }
+.desktop-wallpaper,.desktop-wallpaper canvas { position:fixed; inset:0; width:100%; height:100%; overflow:hidden; }
+body:has(.desktop-wallpaper),body:has(.desktop-wallpaper) #root { background:#07101d; overflow:hidden; }
+body:has(.visual-mask-panel),body:has(.visual-mask-panel) #root { background:#080d1c; color:#f2f6ff; overflow:auto; user-select:text; }
+.visual-mask-panel { min-height:100vh; box-sizing:border-box; padding:24px; font:14px/1.45 "Segoe UI",system-ui,sans-serif; background:radial-gradient(ellipse at 95% 0,#19386c 0,transparent 55%),#080d1c; }
+.visual-mask-panel h1 { margin:0; font-size:23px; }
+.visual-mask-panel h2 { margin:17px 0 8px; color:#dbe8ff; font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+.visual-mask-options { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+.visual-mask-options button,.visual-mask-apply { min-height:35px; border:1px solid #ffffff20; border-radius:8px; padding:7px 9px; background:#ffffff08; color:#dce6fb; font:600 11px "Segoe UI",system-ui,sans-serif; cursor:pointer; }
+.visual-mask-options button[aria-pressed="true"] { border-color:#7ce8f6; background:#27517a70; color:#f2fbff; }
+.visual-mask-options.styles { grid-template-columns:repeat(4,1fr); }
+.visual-mask-apply { width:100%; margin-top:15px; border-color:#89b1ff65; background:#3875e8; color:white; }
+.visual-mask-apply:disabled { opacity:.5; cursor:default; }
+.desktop-rug-window { display:grid; width:100vw; height:100vh; padding:13px; box-sizing:border-box; background:transparent; cursor:grab; user-select:none; }
+.desktop-rug-window:active { cursor:grabbing; }
+.desktop-rug-surface { position:relative; width:100%; height:100%; overflow:hidden; border-radius:15px; box-sizing:border-box; }
+.desktop-rug-label { position:absolute; left:14px; top:12px; z-index:2; padding:5px 8px; border:1px solid #ffffff55; border-radius:7px; background:#07111d99; color:#f4f8ff; font:800 9px/1 "Segoe UI",system-ui,sans-serif; letter-spacing:.12em; text-shadow:0 1px 4px #000; }
+.desktop-rug-close { position:absolute; right:11px; top:9px; z-index:3; width:30px; height:30px; border:1px solid #ffffff88; border-radius:50%; background:#06101ccc; color:white; font:22px/1 "Segoe UI",sans-serif; cursor:pointer; }
+.desktop-rug-close:hover { background:#a72f4a; }
+.cover-rug .desktop-rug-surface { border:10px solid #563722; outline:2px solid #d5b07a; background:repeating-linear-gradient(0deg,#0000 0 3px,#4b2d1e44 3px 4px),repeating-linear-gradient(90deg,#0000 0 5px,#fff0 5px 6px),repeating-linear-gradient(90deg,#b58a58 0 2px,#cfaa73 2px 4px,#a77b4c 4px 6px); box-shadow:inset 0 0 0 3px #e3c28b,inset 0 0 35px #311b10aa,0 20px 48px #0009; }
+.cover-rug .desktop-rug-fringe { position:absolute; inset:0; border:5px dotted #e0c18f; border-radius:9px; pointer-events:none; }
+.cover-web .desktop-rug-surface { border:1px solid #bddef0aa; background:radial-gradient(ellipse at 50% 40%,#11294248,#030a17a8 80%); box-shadow:inset 0 0 30px #77caff52,0 16px 42px #0008; }
+.desktop-rug-web { position:absolute; inset:0; width:100%; height:100%; }
+.cover-frost .desktop-rug-surface { border:1px solid #e3f8ff99; background:linear-gradient(135deg,#c6f1ff9c,#6dbde47a 52%,#dffbff9c); box-shadow:inset 0 0 45px #fff9,0 16px 42px #0008; backdrop-filter:blur(5px); }
+.cover-dim .desktop-rug-surface { border:1px solid #6d88b366; background:radial-gradient(ellipse at 35% 25%,#1d2b45e8,#040812f2); box-shadow:inset 0 0 45px #000b,0 16px 42px #0008; }
+.cover-ember .desktop-rug-surface { border:1px solid #ffb56b; background:radial-gradient(ellipse at 60% 60%,#ff851cdd,#59130df0 73%); box-shadow:inset 0 0 55px #ffcc6877,0 16px 42px #0008; }

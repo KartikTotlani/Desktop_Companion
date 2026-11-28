@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "screensaver",
+  "description": "NOVA screensaver preview can exit through its explicit UI and key handler",
+  "windows": ["screensaver-*"],
+  "permissions": []
+}
